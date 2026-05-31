@@ -1,16 +1,33 @@
-# React + Vite
+## The purpose:
+Dividing the project into folders and files. 
+Creating a neat and clean project so that it is easy to read and develop.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## The new structed of the project:
+-public:
+    data.json
 
-Currently, two official plugins are available:
+-src:
+    assest
+    components
+    asserts.jsx
+    App.jsx
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Description for significant folders/files    
+# data.json-
+Contain all the local data. 
+Data retrieval is done through.
 
-## React Compiler
+# assest-
+Contain images and logos.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# components-
+Dividing functions into files, so you can import when only a specific component is needed.
 
-## Expanding the ESLint configuration
+# asserts.jsx-
+Contain all the messages printed to the console.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# App.jsx-
+The original file with clean and reduced code.
+
+
+
